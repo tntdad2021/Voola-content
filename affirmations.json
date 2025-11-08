@@ -1,0 +1,27 @@
+{
+  "angry": [
+    "You are safe. You are heard.",
+    "Let the fire pass through you.",
+    "You can pause. You can breathe."
+  ],
+  "sad": [
+    "You are not alone.",
+    "Tears are truth leaving the body.",
+    "You are held in this moment."
+  ],
+  "neutral": [
+    "Let’s make today delightful.",
+    "You’re a spark waiting to catch.",
+    "What if something wonderful happens?"
+  ],
+  "happy": [
+    "Your joy is contagious.",
+    "You glow from the inside out.",
+    "This moment is yours to savor."
+  ],
+  "peaceful": [
+    "Breathe in calm. You are whole.",
+    "Stillness is strength.",
+    "You are exactly where you need to be."
+  ]
+}
